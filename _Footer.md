@@ -25,7 +25,7 @@
 
 2.矢量线内部（z方向更平滑）
     
-![ll](https://github.com/MIXIAOXIN/ir_super_voxel/images/ /2.png)
+![ll](https://github.com/MIXIAOXIN/ir_super_voxel/images/2.png)
 ![](images/2.png)
 
 红色为原始结果，绿色为优化后结果
