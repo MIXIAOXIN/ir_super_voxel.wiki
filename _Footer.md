@@ -14,7 +14,7 @@
     3.原Bezier曲线拟合使用的是抽样点，此时使用的是分段后的全部点。
 
 结果对比：
-![]( file:///home/mixiaoxin/%E5%9B%BE%E7%89%87/2019-02-19%2016-10-38%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE.png)
+![红（原）VS 绿（新）](images/vectorization_renew.png)
 
 
 
